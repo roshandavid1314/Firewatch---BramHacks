@@ -1,0 +1,29 @@
+🔥 WILDFIRE ALERT SYSTEM - START HERE
+=====================================
+
+ISSUE: Localhost not working
+REASON: Node.js is not installed
+
+QUICK FIX:
+----------
+1. Install Node.js:
+   - Visit: https://nodejs.org/
+   - Download LTS version
+   - Install it
+   - RESTART your terminal
+
+2. Verify installation:
+   node --version
+   npm --version
+
+3. Install dependencies:
+   cd backend && npm install
+   cd ../frontend && npm install
+
+4. Start servers (2 terminals needed):
+   Terminal 1: cd backend && npm start
+   Terminal 2: cd frontend && npm run dev
+
+5. Open browser: http://localhost:5173
+
+See SETUP_GUIDE.md for detailed troubleshooting!
