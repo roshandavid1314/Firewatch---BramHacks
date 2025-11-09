@@ -37,3 +37,5 @@ Thumbs.db
 *.tmp
 .cache/
 
+# GitHub
+push_instructions.txt
